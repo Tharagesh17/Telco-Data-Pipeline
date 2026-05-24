@@ -1,0 +1,13 @@
+ticket_id,priority,status,IMPACT_SCORE,AFFECTED_CELLS,ROOT_CAUSE
+TT-2025-001,P1,Closed,4,"Cell_Alpha_001, Cell_Beta_002, Cell_Delta_004",identified as a fiber cut on span between SWITCH-CORE-01 and SWITCH-ACC-01 at segment KM-42
+TT-2025-002,P2,Open,4,"Cell_Beta_002, Cell_Kappa_010",is increased subscriber load due to nearby site Cell_Kappa_010 being offline for planned maintenance
+TT-2025-003,P3,Closed,1,,
+TT-2025-004,P1,Closed,4,,mismatched encryption proposals after a scheduled policy update pushed at 10:30
+TT-2025-005,P2,Open,4,"BTS-7742, Cell_Gamma_003",
+TT-2025-006,P3,Open,3,"Cell_Beta_002, Cell_Lambda_011, Cell_Mu_012, Cell_Nu_013",
+TT-2025-007,P1,Closed,4,,
+TT-2025-008,P2,Open,4,Cell_Alpha_001,
+TT-2025-009,P3,Closed,1,,
+TT-2025-010,P2,Open,4,,degraded fiber patch cord or dirty connector
+TT-2025-011,P1,Open,6,"BTS-5501, Cell_Delta_004, Cell_Epsilon_005, Cell_Zeta_006",traffic overflow
+TT-2025-012,P3,Open,3,"Cell_Beta_002, Cell_Gamma_003, Cell_Sigma_020",

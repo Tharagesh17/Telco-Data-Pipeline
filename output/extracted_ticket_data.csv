@@ -1,0 +1,13 @@
+TICKET_ID,AFFECTED_CELLS,AFFECTED_DEVICES,AFFECTED_USERS,MEASUREMENTS,ROOT_CAUSE,FINANCIAL_IMPACT
+TT-2025-001,"Cell_Alpha_001, Cell_Beta_002, Cell_Delta_004","SWITCH-ACC-01, SWITCH-CORE-01",1200,N/A,identified as a fiber cut on span between SWITCH-CORE-01 and SWITCH-ACC-01 at segment KM-42,N/A
+TT-2025-002,"Cell_Beta_002, Cell_Kappa_010",,N/A,"{""RSRP_dBm"": [""-112""], ""Throughput_Mbps"": [""45"", ""28""], ""PRB_Pct"": [""90""]}",is increased subscriber load due to nearby site Cell_Kappa_010 being offline for planned maintenance,N/A
+TT-2025-003,,SERVER-GPU-01,N/A,N/A,N/A,N/A
+TT-2025-004,,FIREWALL-MAIN-01,N/A,N/A,mismatched encryption proposals after a scheduled policy update pushed at 10:30,N/A
+TT-2025-005,"BTS-7742, Cell_Gamma_003",,N/A,"{""RSRP_dBm"": [""-118""], ""RSRQ_dB"": [""-14""]}",N/A,"USD 45,000"
+TT-2025-006,"Cell_Beta_002, Cell_Lambda_011, Cell_Mu_012, Cell_Nu_013",,N/A,"{""PRB_Pct"": [""92""]}",N/A,"USD 120,000, USD 250,000"
+TT-2025-007,,FIREWALL-MAIN-01,N/A,N/A,N/A,N/A
+TT-2025-008,Cell_Alpha_001,,340,"{""SINR_dB"": [""12""]}",N/A,N/A
+TT-2025-009,,SWITCH-OOB-04,N/A,N/A,N/A,N/A
+TT-2025-010,,SWITCH-ACC-01,N/A,N/A,degraded fiber patch cord or dirty connector,N/A
+TT-2025-011,"BTS-5501, Cell_Delta_004, Cell_Epsilon_005, Cell_Zeta_006",SWITCH-ACC-04,N/A,N/A,traffic overflow,"USD 350, USD 15"
+TT-2025-012,"Cell_Beta_002, Cell_Gamma_003, Cell_Sigma_020",,N/A,"{""Throughput_Mbps"": [""300""]}",N/A,N/A

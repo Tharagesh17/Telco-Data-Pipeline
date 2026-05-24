@@ -1,0 +1,16 @@
+alert_id,event_id,timestamp,host,severity,problem_name,alert_type
+50001,2001001,,SWITCH-ACC-01,High,Interface ge-0/0/12(to_CORE-SW1): Link down,Problem
+50002,2001002,,SERVER-COMPUTE-01,Average,NIC [NIC.Slot.1-1-1/A0:B1:C2:D3:E4:F5]: Link down,Problem
+50003,2001003,,SERVER-GPU-01,Warning,PCIe 3 Temp: Temperature is above Warning threshold,Problem
+50004,2001004,,FIREWALL-MAIN-01,High,VPN Main-Tunnel1: Tunnel down,Problem
+50005,2001005,,SERVER-COMPUTE-02,Average,Power Supply 1: Status degraded,Problem
+50006,2001006,,SWITCH-CORE-01,Warning,No SNMP data collection,Problem
+50007,2001007,,SWITCH-ACC-03,Average,Interface xe-0/0/23(): Link down,Problem
+50008,2001008,,SERVER-DB-01,Average,System battery [NVDIMM Battery]: Status is not OK,Problem
+50009,2001009,,SWITCH-ACC-01,High,Interface ge-0/0/12(to_CORE-SW1): Link down,Resolved
+50010,2001010,,SWITCH-ACC-01,High,Interface ge-0/0/12(to_CORE-SW1): Link down,Problem
+50011,2001011,,FIREWALL-MAIN-01,Disaster,HA failover detected,Problem
+50012,2001012,,,,,Problem
+50013,2001013,,SWITCH-OOB-04,Average,Interface ge-0/0/46(Fibrolan): Link down,Problem
+50014,2001014,,SERVER-GPU-01,Disaster,PCIe 5 Temp: Temperature is above Disaster threshold,Problem
+50015,2001015,,SWITCH-ACC-04,Average,Interface 1/1/46: Link down,Problem
