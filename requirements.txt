@@ -1,4 +1,8 @@
 pandas
 scikit-learn
+fastapi
+uvicorn
 sqlalchemy
 psycopg2-binary
+streamlit
+plotly
